@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+icons/
+*.spec
+*.exe
+/config.json
+/initial-config.json
+/preview-config.json
+/assets/

@@ -1,0 +1,59 @@
+{
+  "hold_ms": 350,
+  "drag_tolerance_px": 10,
+  "radius": 176,
+  "outer_width": 112,
+  "groups": [
+    {"id": "system", "label": "系统指令", "icon": "terminal"},
+    {"id": "capture", "label": "截图与录制", "icon": "crop"},
+    {"id": "apps", "label": "应用切换与启动", "icon": "app"}
+  ],
+  "deadzone": 56,
+  "font_size": 10,
+  "background": "#FAFFFFFF",
+  "accent": "#007AFF",
+  "foreground": "#3A3A3C",
+  "exclude_fullscreen": true,
+  "accept_injected_input": true,
+  "blocked_processes": [
+    "League of Legends.exe",
+    "VALORANT-Win64-Shipping.exe",
+    "cs2.exe"
+  ],
+  "allowed_processes": [],
+  "items": [
+    {
+      "label": "区域截图",
+      "type": "hotkey",
+      "keys": "WIN+SHIFT+S"
+    },
+    {
+      "label": "屏幕→剪贴板",
+      "type": "screenshot"
+    },
+    {
+      "label": "PowerShell",
+      "type": "program",
+      "path": "powershell.exe",
+      "args": [
+        "-NoLogo"
+      ]
+    },
+    {
+      "label": "任务管理器",
+      "type": "program",
+      "path": "taskmgr.exe",
+      "args": []
+    },
+    {
+      "label": "设置",
+      "type": "settings"
+    },
+    {
+      "label": "资源管理器",
+      "type": "program",
+      "path": "explorer.exe",
+      "args": []
+    }
+  ]
+}
